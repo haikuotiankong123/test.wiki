@@ -5,7 +5,9 @@
 `git clone 链接地址`
 
 # 增加文件
-`git add 文件名`
+```javascript
+git add 文件名
+```
 
 #增加多个文件(或新增全部文件) 
 `git add .`
